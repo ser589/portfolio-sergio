@@ -3,7 +3,7 @@ export const perfil = {
   nome: 'Sergio',
   cargo: 'Estagiário no setor de TI da prefeitura do município de Doutor Severiano',
   chamada: 'Olá, eu sou o Sergio.',
-  resumo: 'Troque este texto por uma apresentação curta: o que o Sergio faz, para quem e o que ele busca agora.',
+  resumo: 'Aluno do curso de informática do IFRN, atualmente estagiário no setor de TI da prefeitura do município de Doutor Severiano, com experiência em manutenção de hardware e suporte técnico.',
   local: 'Doutor Severiano, RN',
   email: 'sergio22@emanuel@gmail.com',
   links: [
